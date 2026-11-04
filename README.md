@@ -1,29 +1,26 @@
 # DevOps Learning Journey
 
-Hands-on notes from my transition into DevOps — every lab here was run by me, on my own Ubuntu VM.
+My notes while moving into DevOps. Every lab here was done by me on my own Ubuntu VM.
 
-## About Me
-I'm Elsayed Allaw, a Computer Science graduate (2025) and a former React / React Native developer.
-I built and shipped a company's web platform and mobile app end to end, and I'm now moving into DevOps
-to work on what happens after the code: deployment, infrastructure, and reliability.
+## About me
+I'm Elsayed Allaw, CS graduate (2025). I worked as a React and React Native developer and built a company's website and mobile app from scratch until they were live on Google Play and the App Store.
+Now I'm moving into DevOps because I want to work on what happens after the code: deployment, servers, and keeping things running.
 
-## Why This Repo
-This is my public learning log. For every topic I document:
-- the problem or task
-- the commands I ran
-- the real output I got (including my mistakes)
-- what I learned
+## What you'll find here
+For each topic I write down:
+- the task or the problem
+- the commands I used
+- the real output I got (mistakes included)
+- what I learned from it
 
-## My Rules
-- I type and run every command myself.
-- Only real output goes here — nothing copied or invented.
-- A skill counts as learned only after I can explain it, do it, and solve a practical task without step-by-step help.
+## How I work
+- I run every command myself.
+- I only put real output here.
+- I don't mark a topic as done until I can explain it and solve a practical task on my own.
 
-## Structure
-| Folder | Topics |
-|---|---|
-| `linux/` | Permissions, users & groups, processes, logs, disk usage |
-| `networking/` | IP addresses, ports, TCP/UDP, DNS |
+## Folders
+- `linux/` : permissions, users and groups, processes, logs, disk usage
+- `networking/` : IP addresses, ports, TCP/UDP, DNS
 
 ## Progress
 - [x] Linux fundamentals
@@ -36,5 +33,5 @@ This is my public learning log. For every topic I document:
 - [ ] Terraform
 - [ ] Kubernetes
 
-## Lab Environment
+## Lab setup
 Ubuntu 24.04 LTS on VirtualBox
